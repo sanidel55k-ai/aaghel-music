@@ -1,5 +1,14 @@
+
 {
   "version": 1,
   "languages": ["ku", "fa", "ar", "en"],
-  "songs": []
+  "songs": [
+    {
+      "title": "Khuzge",
+      "artist": "Majid Esfahani",
+      "language": "ku",
+      "audioUrl": "https://files.catbox.moe/hnddm2.mp3",
+      "aliases": ["Khuzge", "خوزگه"]
+    }
+  ]
 }
